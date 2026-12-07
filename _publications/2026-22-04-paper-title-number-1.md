@@ -7,7 +7,7 @@ excerpt:
 date: November 2026
 venue: 'PLoS One'
 #slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
-paperurl: '[https://www.biorxiv.org/content/10.64898/2026.04.16.718961v2.full.pdf+html](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361776)'
+paperurl: '[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361776](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361776)'
 #bibtexurl: 'http://academicpages.github.io/files/bibtex1.bib'
 citation: 'Sotero Silva N, Kayser C (2026) Stability of eye movement-related eardrum oscillations to acoustic and gravitational/postural manipulations. PLoS One 21(11): e0361776. doi: https://doi.org/10.1371/journal.pone.0361776'
 ---
